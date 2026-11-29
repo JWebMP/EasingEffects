@@ -172,7 +172,7 @@ JQEasingEffects.easeInOutBounce
 
 ### Technology Stack
 
-- **Backend**: Java 25 LTS, Maven, GuicedEE (IoC)
+- **Backend**: Java 25 LTS, Maven, Guiced (IoC)
 - **Frontend**: Angular 21, TypeScript, easing library
 - **Integration**: JWebMP Page Configurators, ServiceLoader SPI
 - **Animation**: Easings.net reference implementation
