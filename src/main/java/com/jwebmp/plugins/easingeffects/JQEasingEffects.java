@@ -24,47 +24,44 @@ import com.jwebmp.core.base.html.interfaces.EasingAnimation;
  *
  * @author mmagon
  */
-public enum JQEasingEffects
-		implements EasingAnimation
-{
-
-	linear,
-	slide,
-	swing,
-	fadeIn,
-	fadeOut,
-	easeInQuad,
-	easeOutQuad,
-	easeInOutQuad,
-	easeInCubic,
-	easeOutCubic,
-	easeInOutCubic,
-	easeInQuart,
-	easeOutQuart,
-	easeInOutQuart,
-	easeInQuint,
-	easeOutQuint,
-	easeInOutQuint,
-	easeInExpo,
-	easeOutExpo,
-	easeInOutExpo,
-	easeInSine,
-	easeOutSine,
-	easeInOutSine,
-	easeInCirc,
-	easeOutCirc,
-	easeInOutCirc,
-	easeInElastic,
-	easeOutElastic,
-	easeInOutElastic,
-	easeInBack,
-	easeOutBack,
-	easeInOutBack,
-	easeInBounce,
-	easeOutBounce,
-	easeInOutBounce,
-	/**
-	 * Sets this field as not set
-	 */
-	Unset
+public enum JQEasingEffects implements EasingAnimation {
+    linear,
+    slide,
+    swing,
+    fadeIn,
+    fadeOut,
+    easeInQuad,
+    easeOutQuad,
+    easeInOutQuad,
+    easeInCubic,
+    easeOutCubic,
+    easeInOutCubic,
+    easeInQuart,
+    easeOutQuart,
+    easeInOutQuart,
+    easeInQuint,
+    easeOutQuint,
+    easeInOutQuint,
+    easeInExpo,
+    easeOutExpo,
+    easeInOutExpo,
+    easeInSine,
+    easeOutSine,
+    easeInOutSine,
+    easeInCirc,
+    easeOutCirc,
+    easeInOutCirc,
+    easeInElastic,
+    easeOutElastic,
+    easeInOutElastic,
+    easeInBack,
+    easeOutBack,
+    easeInOutBack,
+    easeInBounce,
+    easeOutBounce,
+    easeInOutBounce,
+    /**
+     * Sets this field as not set
+     */
+    Unset
 }

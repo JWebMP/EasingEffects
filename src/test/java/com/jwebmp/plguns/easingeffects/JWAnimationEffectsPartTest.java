@@ -24,20 +24,15 @@ import org.junit.jupiter.api.Test;
 /**
  * @author GedMarc
  */
-public class JWAnimationEffectsPartTest
-{
+public class JWAnimationEffectsPartTest {
 
-	public JWAnimationEffectsPartTest()
-	{
+    public JWAnimationEffectsPartTest() {}
 
-	}
-
-	@Test
-	public void test()
-	{
-		JQEasingAnimationEffectsPart pt = new JQEasingAnimationEffectsPart();
-		pt.setDirection(Direction.Vertical);
-		pt.setEasing(JQEasingEffects.swing);
-		System.out.println(pt.toString());
-	}
+    @Test
+    public void test() {
+        JQEasingAnimationEffectsPart pt = new JQEasingAnimationEffectsPart();
+        pt.setDirection(Direction.Vertical);
+        pt.setEasing(JQEasingEffects.swing);
+        System.out.println(pt.toString());
+    }
 }

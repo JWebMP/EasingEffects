@@ -23,12 +23,11 @@ import com.jwebmp.core.plugins.ComponentInformation;
 /**
  * @author GedMarc
  */
-@ComponentInformation(name = "Easing Animations ",
-                      description = "Specifies an easing animation for a component",
-                      url = "http://easings.net/")
-public class JQAnimationsFeature
-        extends Feature<JQAnimationsFeature, JavaScriptPart<?>, JQAnimationsFeature>
-{
+@ComponentInformation(
+        name = "Easing Animations ",
+        description = "Specifies an easing animation for a component",
+        url = "http://easings.net/")
+public class JQAnimationsFeature extends Feature<JQAnimationsFeature, JavaScriptPart<?>, JQAnimationsFeature> {
 
     /**
      * The opening effect
@@ -49,8 +48,7 @@ public class JQAnimationsFeature
      * @param openingEffect The effect to use on opening
      * @param closingEffect The effect to use on closing
      */
-    public JQAnimationsFeature(JQEasingEffects openingEffect, JQEasingEffects closingEffect)
-    {
+    public JQAnimationsFeature(JQEasingEffects openingEffect, JQEasingEffects closingEffect) {
         this(openingEffect, closingEffect, 2500);
     }
 
@@ -61,8 +59,7 @@ public class JQAnimationsFeature
      * @param closingEffect The effect to use on closing
      * @param movementSpeed The speed in ms
      */
-    public JQAnimationsFeature(JQEasingEffects openingEffect, JQEasingEffects closingEffect, int movementSpeed)
-    {
+    public JQAnimationsFeature(JQEasingEffects openingEffect, JQEasingEffects closingEffect, int movementSpeed) {
         super("animations");
         this.openingEffect = openingEffect;
         this.closingEffect = closingEffect;
@@ -74,15 +71,13 @@ public class JQAnimationsFeature
      *
      * @param effect Adds an effect to closing and opening with 2500 milliseconds
      */
-    public JQAnimationsFeature(JQEasingEffects effect)
-    {
+    public JQAnimationsFeature(JQEasingEffects effect) {
         this(effect, effect, 2500);
     }
 
     @Override
-    protected void assignFunctionsToComponent()
-    {
-        //No config required
+    protected void assignFunctionsToComponent() {
+        // No config required
     }
 
     /**
@@ -90,8 +85,7 @@ public class JQAnimationsFeature
      *
      * @return
      */
-    public JQEasingEffects getOpeningEffect()
-    {
+    public JQEasingEffects getOpeningEffect() {
         return openingEffect;
     }
 
@@ -100,8 +94,7 @@ public class JQAnimationsFeature
      *
      * @param openingEffect
      */
-    public JQAnimationsFeature setOpeningEffect(JQEasingEffects openingEffect)
-    {
+    public JQAnimationsFeature setOpeningEffect(JQEasingEffects openingEffect) {
         this.openingEffect = openingEffect;
         return this;
     }
@@ -111,8 +104,7 @@ public class JQAnimationsFeature
      *
      * @return
      */
-    public JQEasingEffects getClosingEffect()
-    {
+    public JQEasingEffects getClosingEffect() {
         return closingEffect;
     }
 
@@ -121,8 +113,7 @@ public class JQAnimationsFeature
      *
      * @param closingEffect
      */
-    public JQAnimationsFeature setClosingEffect(JQEasingEffects closingEffect)
-    {
+    public JQAnimationsFeature setClosingEffect(JQEasingEffects closingEffect) {
         this.closingEffect = closingEffect;
         return this;
     }
@@ -132,8 +123,7 @@ public class JQAnimationsFeature
      *
      * @return
      */
-    public int getMovementSpeed()
-    {
+    public int getMovementSpeed() {
         return movementSpeed;
     }
 
@@ -142,8 +132,7 @@ public class JQAnimationsFeature
      *
      * @param movementSpeed
      */
-    public JQAnimationsFeature setMovementSpeed(int movementSpeed)
-    {
+    public JQAnimationsFeature setMovementSpeed(int movementSpeed) {
         this.movementSpeed = movementSpeed;
         return this;
     }
