@@ -35,8 +35,8 @@ class JQEasingPageConfiguratorTest {
         NgScript[] scripts = TYPE.getAnnotationsByType(NgScript.class);
 
         assertEquals(1, scripts.length);
-        // angular.json resolves script paths from the workspace root, so the node_modules prefix is required and
-        // the path must name a file that the jquery.easing 1.4.1 package really ships
+        // the explicit node_modules path is the convention of the other plugins; @angular/build also accepts a bare
+        // module specifier, but the path must in any case name a file that the jquery.easing 1.4.1 package ships
         assertEquals("node_modules/jquery.easing/jquery.easing.min.js", scripts[0].value());
         assertTrue(scripts[0].sortOrder() > 1, "must load after jQuery (sort order 1) because it extends $.easing");
         assertFalse(scripts[0].value().contains("bower_components"));
