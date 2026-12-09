@@ -56,4 +56,12 @@ class JQEasingAnimationEffectsPartTest {
 
         assertEquals("{\n  \"easing\" : \"swing\"\n}", part.toString());
     }
+
+    @Test
+    void theUnsetMarkerIsNotEmittedBecauseItIsNoJQueryEasing() {
+        JQEasingAnimationEffectsPart<?> part = new JQEasingAnimationEffectsPart<>(JQEasingEffects.Unset, 100);
+        assertNull(part.getEasing());
+        assertEquals("{\n  \"duration\" : 100\n}", part.toString());
+        assertEquals("", new JQEasingAnimationEffectsPart<>(JQEasingEffects.Unset).toString());
+    }
 }

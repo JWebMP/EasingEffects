@@ -46,6 +46,11 @@
         </dependency>
 
         <dependency>
+            <groupId>com.jwebmp.plugins</groupId>
+            <artifactId>jquery</artifactId>
+        </dependency>
+
+        <dependency>
             <groupId>com.jwebmp.core</groupId>
             <artifactId>testlib</artifactId>
             <scope>test</scope>

@@ -62,7 +62,7 @@ public class JQEasingAnimationEffectsPart<J extends JQEasingAnimationEffectsPart
      * 		The direction in which to apply it
      */
     public JQEasingAnimationEffectsPart(JQEasingEffects easing, Integer duration, Direction direction) {
-        this.easing = easing;
+        this.easing = markerless(easing);
         this.duration = duration;
         this.direction = direction;
     }
@@ -75,7 +75,7 @@ public class JQEasingAnimationEffectsPart<J extends JQEasingAnimationEffectsPart
      * 		The actual animation to apply
      */
     public JQEasingAnimationEffectsPart(JQEasingEffects easing) {
-        this.easing = easing;
+        this.easing = markerless(easing);
     }
 
     /**
@@ -88,7 +88,7 @@ public class JQEasingAnimationEffectsPart<J extends JQEasingAnimationEffectsPart
      * 		The duration in ms to apply
      */
     public JQEasingAnimationEffectsPart(JQEasingEffects easing, Integer duration) {
-        this.easing = easing;
+        this.easing = markerless(easing);
         this.duration = duration;
     }
 
@@ -96,7 +96,9 @@ public class JQEasingAnimationEffectsPart<J extends JQEasingAnimationEffectsPart
      * Returns the animation effect applied
      * <p>
      *
-     * @return the easing, or null when none is set
+     * @return the easing, or null when none is set or when {@link JQEasingEffects#Unset} was chosen: that constant only
+     * marks "no easing", is not a function on {@code jQuery.easing}, and would make jQuery throw a TypeError if it were
+     * emitted as the easing name, so it is left out of the rendered options and jQuery uses its default
      */
     public JQEasingEffects getEasing() {
         return easing;
@@ -112,7 +114,7 @@ public class JQEasingAnimationEffectsPart<J extends JQEasingAnimationEffectsPart
     @SuppressWarnings("unchecked")
     @NotNull
     public @org.jspecify.annotations.NonNull J setEasing(JQEasingEffects easing) {
-        this.easing = easing;
+        this.easing = markerless(easing);
         return (J) this;
     }
 
@@ -162,5 +164,13 @@ public class JQEasingAnimationEffectsPart<J extends JQEasingAnimationEffectsPart
     public @org.jspecify.annotations.NonNull J setDirection(Direction direction) {
         this.direction = direction;
         return (J) this;
+    }
+
+    /**
+     * {@link JQEasingEffects#Unset} only marks "no easing chosen"; it is not a function on {@code jQuery.easing}, so
+     * it is stored as no easing and never rendered (jQuery would throw a TypeError for the unknown name).
+     */
+    private static JQEasingEffects markerless(JQEasingEffects easing) {
+        return easing == JQEasingEffects.Unset ? null : easing;
     }
 }
