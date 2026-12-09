@@ -49,8 +49,8 @@ import com.jwebmp.core.services.IPageConfigurator;
         pluginArtifactId = "jwebmp-easing-effects",
         pluginModuleName = "com.jwebmp.plugins.easingeffects",
         pluginStatus = PluginStatus.Released)
-@TsDependency(value = "easing", version = "*")
-@NgScript(value = "easing/browser-easing.js", sortOrder = 4)
+@TsDependency(value = "jquery.easing", version = "1.4.1")
+@NgScript(value = "jquery.easing/jquery.easing.min.js", sortOrder = 4)
 public class JQEasingPageConfigurator implements IPageConfigurator<JQEasingPageConfigurator> {
     /**
      * If this configurator is enabled

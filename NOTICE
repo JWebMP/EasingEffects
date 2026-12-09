@@ -7,7 +7,4 @@ This plugin declares the following third-party libraries as npm dependencies. Th
 downloaded by the application build and are not redistributed in this artifact; each remains
 under its own licence.
 
-  easing - UNKNOWN - https://github.com/rook2pawn/node-easing
-
-Licence of the following libraries must be confirmed or obtained separately before use:
-  easing (UNKNOWN)
+  jquery.easing - BSD-3-Clause - https://github.com/gdsmith/jquery.easing

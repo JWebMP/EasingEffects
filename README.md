@@ -43,7 +43,7 @@ The plugin automatically includes easing dependencies:
 ```json
 {
   "dependencies": {
-    "easing": "*"
+    "jquery.easing": "1.4.1"
   }
 }
 ```
@@ -52,7 +52,7 @@ The plugin automatically includes easing dependencies:
 
 - **33 Easing Functions** — Complete library of animation timing functions
 - **Type-Safe Enum API** — Java enum for compile-time safety and IDE autocomplete
-- **Angular 21 Integration** — Auto-loaded via PageConfigurator with browser-easing.js
+- **Angular 21 Integration** — Auto-loaded via PageConfigurator with jquery.easing.min.js
 - **Based on easings.net** — Industry-standard easing reference implementation
 - **Zero Configuration** — Auto-registered via ServiceLoader SPI
 - **Modular Architecture** — JPMS module with explicit dependencies
@@ -316,8 +316,8 @@ public class EasingEffectsTest {
 The plugin is automatically configured when present on the classpath:
 
 ```java
-@TsDependency(value = "easing", version = "*")
-@NgScript(name = "Easing", value = "easing/browser-easing.js", sortOrder = 4)
+@TsDependency(value = "jquery.easing", version = "1.4.1")
+@NgScript(value = "jquery.easing/jquery.easing.min.js", sortOrder = 4)
 public class JQEasingPageConfigurator implements IPageConfigurator {
     // Auto-loaded via ServiceLoader SPI
 }
