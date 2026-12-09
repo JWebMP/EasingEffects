@@ -42,8 +42,6 @@ import com.jwebmp.core.services.IPageConfigurator;
         pluginWikiUrl = "https://github.com/GedMarc/JWebMP-JQEasingEffects/wiki",
         pluginOriginalHomepage = "http://easings.net/",
         pluginDownloadUrl = "https://mvnrepository.com/artifact/com.jwebmp.plugins.javascript/jwebmp-easing-effects",
-        pluginIconUrl = "bower_components/jquery-easing/icon.png",
-        pluginIconImageUrl = "bower_components/jquery-easing/example.png",
         pluginLastUpdatedDate = "2017/03/04",
         pluginGroupId = "com.jwebmp.plugins.javascript",
         pluginArtifactId = "jwebmp-easing-effects",
