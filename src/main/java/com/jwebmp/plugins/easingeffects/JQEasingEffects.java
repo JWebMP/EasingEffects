@@ -19,16 +19,44 @@ package com.jwebmp.plugins.easingeffects;
 import com.jwebmp.core.base.html.interfaces.EasingAnimation;
 
 /**
- * Defines the effects available in the Easing Animation Suite
+ * Defines the easing names available to jQuery based animations.
  * <p>
+ * The constant names are emitted verbatim as the easing name, so every easing constant matches a function registered on
+ * {@code jQuery.easing}: {@code linear} and {@code swing} come from jQuery itself, the {@code easeIn*}, {@code easeOut*}
+ * and {@code easeInOut*} families, and {@code jswing}, come from the
+ * <a href="https://github.com/gdsmith/jquery.easing">jquery.easing</a> 1.4.1 npm package (BSD-3-Clause). See
+ * <a href="https://easings.net/">easings.net</a> for a visual reference of each curve.
+ * <p>
+ * {@link #slide}, {@link #fadeIn} and {@link #fadeOut} are not easing functions; they are the effect / method names that
+ * dependent plugins accept in the same option slot (for example the toastr show and hide methods, or the layout
+ * effect name) and are kept for compatibility. {@link #Unset} is a marker only and is not a jQuery easing.
  *
  * @author mmagon
  */
 public enum JQEasingEffects implements EasingAnimation {
+    /**
+     * The jQuery built in constant speed easing
+     */
     linear,
+    /**
+     * The jQuery effect name for sliding; not a jquery.easing function
+     */
     slide,
+    /**
+     * The jQuery built in easing; jquery.easing redirects it to the default easing (easeOutQuad)
+     */
     swing,
+    /**
+     * The original jQuery swing easing, preserved by jquery.easing as {@code jswing}
+     */
+    jswing,
+    /**
+     * The jQuery method name for fading in; not a jquery.easing function
+     */
     fadeIn,
+    /**
+     * The jQuery method name for fading out; not a jquery.easing function
+     */
     fadeOut,
     easeInQuad,
     easeOutQuad,

@@ -48,7 +48,7 @@ import com.jwebmp.core.services.IPageConfigurator;
         pluginModuleName = "com.jwebmp.plugins.easingeffects",
         pluginStatus = PluginStatus.Released)
 @TsDependency(value = "jquery.easing", version = "1.4.1")
-@NgScript(value = "jquery.easing/jquery.easing.min.js", sortOrder = 4)
+@NgScript(value = "node_modules/jquery.easing/jquery.easing.min.js", sortOrder = 4)
 public class JQEasingPageConfigurator implements IPageConfigurator<JQEasingPageConfigurator> {
     /**
      * If this configurator is enabled
@@ -68,22 +68,22 @@ public class JQEasingPageConfigurator implements IPageConfigurator<JQEasingPageC
     }
 
     /**
-     * Method isEnabled returns the enabled of this AngularAnimatedChangePageConfigurator object.
+     * Method isEnabled returns the enabled of this JQEasingPageConfigurator object.
      * <p>
      * If this configurator is enabled
      *
-     * @return the enabled (type boolean) of this AngularAnimatedChangePageConfigurator object.
+     * @return the enabled (type boolean) of this JQEasingPageConfigurator object.
      */
     public static boolean isEnabled() {
         return JQEasingPageConfigurator.enabled;
     }
 
     /**
-     * Method setEnabled sets the enabled of this AngularAnimatedChangePageConfigurator object.
+     * Method setEnabled sets the enabled of this JQEasingPageConfigurator object.
      * <p>
      * If this configurator is enabled
      *
-     * @param mustEnable the enabled of this AngularAnimatedChangePageConfigurator object.
+     * @param mustEnable the enabled of this JQEasingPageConfigurator object.
      */
     public static void setEnabled(boolean mustEnable) {
         JQEasingPageConfigurator.enabled = mustEnable;

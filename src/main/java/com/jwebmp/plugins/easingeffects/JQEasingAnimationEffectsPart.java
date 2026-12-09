@@ -97,7 +97,7 @@ public class JQEasingAnimationEffectsPart<J extends JQEasingAnimationEffectsPart
      * Returns the animation effect applied
      * <p>
      *
-     * @return
+     * @return the easing, or null when none is set
      */
     public JQEasingEffects getEasing() {
         return easing;
@@ -107,7 +107,8 @@ public class JQEasingAnimationEffectsPart<J extends JQEasingAnimationEffectsPart
      * Sets the animation effect to apply
      * <p>
      *
-     * @param easing
+     * @param easing the easing, emitted by name as the {@code easing} option
+     * @return this part
      */
     @SuppressWarnings("unchecked")
     @NotNull
@@ -120,7 +121,7 @@ public class JQEasingAnimationEffectsPart<J extends JQEasingAnimationEffectsPart
      * Gets the duration in ms applied
      * <p>
      *
-     * @return
+     * @return the duration in milliseconds, or null when none is set
      */
     public Integer getDuration() {
         return duration;
@@ -130,7 +131,8 @@ public class JQEasingAnimationEffectsPart<J extends JQEasingAnimationEffectsPart
      * Sets the duration in ms to apply
      * <p>
      *
-     * @param duration
+     * @param duration the duration in milliseconds, emitted as the {@code duration} option
+     * @return this part
      */
     @SuppressWarnings("unchecked")
     @NotNull
@@ -143,7 +145,7 @@ public class JQEasingAnimationEffectsPart<J extends JQEasingAnimationEffectsPart
      * Gets the direction for the animation to perform
      * <p>
      *
-     * @return
+     * @return the direction, or null when none is set
      */
     public Direction getDirection() {
         return direction;
@@ -153,7 +155,8 @@ public class JQEasingAnimationEffectsPart<J extends JQEasingAnimationEffectsPart
      * Sets the direction of the animation to perform
      * <p>
      *
-     * @param direction
+     * @param direction the direction, emitted as the {@code direction} option
+     * @return this part
      */
     @SuppressWarnings("unchecked")
     @NotNull

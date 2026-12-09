@@ -20,8 +20,8 @@
 
     <packaging>jar</packaging>
     <version>2.0.3-SNAPSHOT</version>
-    <name>Easing Effects</name>
-    <description>The JWebSwing implementation for Easing Effects</description>
+    <name>JWebMP jQuery Easing Effects</name>
+    <description>JWebMP wrapper for the jquery.easing 1.4.1 npm package (BSD-3-Clause): the JQEasingEffects enum of easing names, the animation options part and feature, and the page configurator that contributes the npm dependency and its script to the Angular build</description>
     <url>https://github.com/JWebMP/EasingEffects</url>
 
     <issueManagement>

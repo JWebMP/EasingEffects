@@ -27,7 +27,7 @@ import com.jwebmp.core.plugins.ComponentInformation;
         name = "Easing Animations ",
         description = "Specifies an easing animation for a component",
         url = "http://easings.net/")
-public class JQAnimationsFeature extends Feature<JQAnimationsFeature, JavaScriptPart<?>, JQAnimationsFeature> {
+public class JQAnimationsFeature<J extends JQAnimationsFeature<J>> extends Feature<J, JavaScriptPart<?>, J> {
 
     /**
      * The opening effect
@@ -38,7 +38,7 @@ public class JQAnimationsFeature extends Feature<JQAnimationsFeature, JavaScript
      */
     private JQEasingEffects closingEffect;
     /**
-     * The movement speed (default 200)
+     * The movement speed in milliseconds (default 2500)
      */
     private int movementSpeed = 2500;
 
@@ -81,59 +81,65 @@ public class JQAnimationsFeature extends Feature<JQAnimationsFeature, JavaScript
     }
 
     /**
-     * Returns the opening effect
+     * Returns the easing applied when the component opens
      *
-     * @return
+     * @return the opening effect
      */
     public JQEasingEffects getOpeningEffect() {
         return openingEffect;
     }
 
     /**
-     * Sets the opening effect
+     * Sets the easing applied when the component opens
      *
-     * @param openingEffect
+     * @param openingEffect the opening effect
+     * @return this feature
      */
-    public JQAnimationsFeature setOpeningEffect(JQEasingEffects openingEffect) {
+    @SuppressWarnings("unchecked")
+    public J setOpeningEffect(JQEasingEffects openingEffect) {
         this.openingEffect = openingEffect;
-        return this;
+        return (J) this;
     }
 
     /**
-     * Gets the closing effect
+     * Returns the easing applied when the component closes
      *
-     * @return
+     * @return the closing effect
      */
     public JQEasingEffects getClosingEffect() {
         return closingEffect;
     }
 
     /**
-     * Sets the closing effect
+     * Sets the easing applied when the component closes
      *
-     * @param closingEffect
+     * @param closingEffect the closing effect
+     * @return this feature
      */
-    public JQAnimationsFeature setClosingEffect(JQEasingEffects closingEffect) {
+    @SuppressWarnings("unchecked")
+    public J setClosingEffect(JQEasingEffects closingEffect) {
         this.closingEffect = closingEffect;
-        return this;
+        return (J) this;
     }
 
     /**
-     * Gets the movement speed
+     * Returns the animation duration
      *
-     * @return
+     * @return the movement speed in milliseconds (default 2500)
      */
     public int getMovementSpeed() {
         return movementSpeed;
     }
 
     /**
-     * Sets the movement speed
+     * Sets the animation duration
      *
-     * @param movementSpeed
+     * @param movementSpeed the movement speed in milliseconds
+     * @return this feature
      */
-    public JQAnimationsFeature setMovementSpeed(int movementSpeed) {
+    @SuppressWarnings("unchecked")
+    public J setMovementSpeed(int movementSpeed) {
         this.movementSpeed = movementSpeed;
-        return this;
+        return (J) this;
     }
 }
