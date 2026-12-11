@@ -1,10 +1,8 @@
 module com.jwebmp.plugins.easingeffects {
     exports com.jwebmp.plugins.easingeffects;
 
-    requires com.jwebmp.core.base.angular.client;
     requires com.jwebmp.client;
     requires com.jwebmp.core;
-    requires com.jwebmp.plugins.jquery;
 
     provides com.jwebmp.core.services.IPageConfigurator with
             com.jwebmp.plugins.easingeffects.JQEasingPageConfigurator;

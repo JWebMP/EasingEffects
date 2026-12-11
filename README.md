@@ -36,23 +36,14 @@ implementation("com.jwebmp.plugins:easing-effects:2.0.0-SNAPSHOT")
 ```
 </details>
 
-### NPM Dependencies
-
-The plugin automatically includes easing dependencies:
-
-```json
-{
-  "dependencies": {
-    "jquery.easing": "1.4.1"
-  }
-}
-```
+Add `easing-effects` when you need the Java easing names or animation options. For browser animations that call
+jQuery, add `com.jwebmp.plugins:jquery`. The jQuery plugin includes Easing Effects and registers the
+`jquery.easing` browser script.
 
 ## Features
 
 - **33 Easing Functions** — Complete library of animation timing functions
 - **Type-Safe Enum API** — Java enum for compile-time safety and IDE autocomplete
-- **Angular 21 Integration** — Auto-loaded via PageConfigurator with jquery.easing.min.js
 - **Based on easings.net** — Industry-standard easing reference implementation
 - **Zero Configuration** — Auto-registered via ServiceLoader SPI
 - **Modular Architecture** — JPMS module with explicit dependencies
@@ -90,22 +81,12 @@ public class AnimatedComponent extends Div<AnimatedComponent> {
 }
 ```
 
-### TypeScript/Angular Usage
+### jQuery Usage
 
-The easing functions are available in the Angular application:
+With the jQuery plugin enabled, pass a named easing to a jQuery animation.
 
-```typescript
-import { easeInOutQuad, easeOutBounce } from 'easing';
-
-// Use in Angular animations
-animations: [
-  trigger('slideIn', [
-    transition(':enter', [
-      style({ transform: 'translateX(-100%)' }),
-      animate('500ms', style({ transform: 'translateX(0)' }))
-    ])
-  ])
-]
+```javascript
+jQuery('#panel').animate({ opacity: 1 }, 500, 'easeInOutQuad');
 ```
 
 ### All Available Easing Functions
@@ -311,23 +292,8 @@ public class EasingEffectsTest {
 
 ## Configuration
 
-### Auto-Configuration via PageConfigurator
-
-The plugin is automatically configured when present on the classpath:
-
-```java
-@TsDependency(value = "jquery.easing", version = "1.4.1")
-@NgScript(value = "jquery.easing/jquery.easing.min.js", sortOrder = 4)
-public class JQEasingPageConfigurator implements IPageConfigurator {
-    // Auto-loaded via ServiceLoader SPI
-}
-```
-
-### Manual Disable (Optional)
-
-```java
-JQEasingPageConfigurator.setEnabled(false);
-```
+The Easing Effects module provides the Java API. The jQuery module owns the Angular npm and script configuration
+for `jquery.easing` and loads it after jQuery.
 
 ---
 
@@ -336,9 +302,7 @@ JQEasingPageConfigurator.setEnabled(false);
 ```
 com.jwebmp.plugins.easingeffects
  ├── com.jwebmp.core              (JWebMP core)
- ├── com.jwebmp.client            (Client-side integration)
- ├── com.jwebmp.typescript.client (TypeScript generation)
- └── jakarta.validation           (Bean validation)
+ └── com.jwebmp.client            (Client-side integration)
 ```
 
 ### Exported Packages

@@ -15,14 +15,14 @@
  */
 package com.jwebmp.plugins.easingeffects;
 
-import com.jwebmp.core.base.angular.client.annotations.angularconfig.NgScript;
-import com.jwebmp.core.base.angular.client.annotations.typescript.TsDependency;
 import com.jwebmp.core.plugins.PluginInformation;
 import com.jwebmp.core.plugins.PluginStatus;
 import com.jwebmp.core.services.IPage;
 import com.jwebmp.core.services.IPageConfigurator;
 
 /**
+ * Provides the easing plugin metadata and retains its page configurator API.
+ *
  * @author GedMarc
  * @since 26 Feb 2017
  */
@@ -33,7 +33,6 @@ import com.jwebmp.core.services.IPageConfigurator;
                 "Animations are a huge part of making compelling web applications and sites. Users have come to expect highly responsive and interactive user interfaces. Animating your interface, however, is not necessarily straightforward. What should be animated, when, and what kind of feel should the animation have?"
                         + "<br/>In classic animation, the term for motion that starts slowly and accelerates is \"slow in,\" and for motion that starts quickly and decelerates is \"slow out.\" The terminology most commonly used on the web for these are “ease in? and “ease out,? respectively. Sometimes the two are combined, which is called \"ease in out.\" Easing, then, is really the process of making the animation less severe or pronounced.",
         pluginVersion = "1.4.1",
-        pluginDependancyUniqueIDs = "jquery",
         pluginCategories = "animation, jquery,easing",
         pluginSubtitle = "A jQuery plugin from GSGD to give advanced easing options.",
         pluginGitUrl = "https://github.com/GedMarc/JWebMP-JQEasingEffects",
@@ -46,8 +45,6 @@ import com.jwebmp.core.services.IPageConfigurator;
         pluginArtifactId = "jwebmp-easing-effects",
         pluginModuleName = "com.jwebmp.plugins.easingeffects",
         pluginStatus = PluginStatus.Released)
-@TsDependency(value = "jquery.easing", version = "1.4.1")
-@NgScript(value = "node_modules/jquery.easing/jquery.easing.min.js", sortOrder = 4)
 public class JQEasingPageConfigurator implements IPageConfigurator<JQEasingPageConfigurator> {
     /**
      * If this configurator is enabled

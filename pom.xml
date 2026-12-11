@@ -20,8 +20,8 @@
 
     <packaging>jar</packaging>
     <version>2.0.3-SNAPSHOT</version>
-    <name>JWebMP jQuery Easing Effects</name>
-    <description>JWebMP wrapper for the jquery.easing 1.4.1 npm package (BSD-3-Clause): the JQEasingEffects enum of easing names, the animation options part and feature, and the page configurator that contributes the npm dependency and its script to the Angular build</description>
+    <name>JWebMP Easing Effects</name>
+    <description>Shared easing names and animation options for JWebMP</description>
     <url>https://github.com/JWebMP/EasingEffects</url>
 
     <issueManagement>
@@ -38,16 +38,6 @@
         <dependency>
             <groupId>com.jwebmp</groupId>
             <artifactId>jwebmp-core</artifactId>
-        </dependency>
-
-        <dependency>
-            <groupId>com.jwebmp.plugins</groupId>
-            <artifactId>typescript-client</artifactId>
-        </dependency>
-
-        <dependency>
-            <groupId>com.jwebmp.plugins</groupId>
-            <artifactId>jquery</artifactId>
         </dependency>
 
         <dependency>
